@@ -1,139 +1,235 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B16,45:10213D,100:00D9FF&text=KEVIN&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20PROJECT%20BUILDER&descSize=17&descAlignY=60&animation=fadeIn&section=header" width="100%" alt="Kevin — Software Developer and Project Builder" />
-
-<a href="https://github.com/kevindepro10-cool">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=620&lines=Turning+ideas+into+working+software.;Building+tools%2C+apps+and+experiments.;Learning.+Creating.+Improving." alt="Developer introduction" />
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=260&color=0:050816,35:0B1830,70:123B61,100:00D9FF&text=KEVIN&fontSize=90&fontColor=FFFFFF&fontAlignY=43&desc=DEVELOPER%20%7C%20CREATOR%20%7C%20INNOVATOR&descSize=17&descAlignY=68&animation=fadeIn" />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-@kevindepro10--cool-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kevindepro10-cool)
-[![Followers](https://img.shields.io/github/followers/kevindepro10-cool?style=for-the-badge&logo=github&label=Followers&color=111827)](https://github.com/kevindepro10-cool?tab=followers)
-[![Profile Views](https://komarev.com/ghpvc/?username=kevindepro10-cool&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS)](https://github.com/kevindepro10-cool)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=700&color=00D9FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub.;Building+software+that+matters.;Exploring+AI+%26+automation.;Turning+ideas+into+reality.;Always+learning.+Always+building." />
+
+<br/><br/>
+
+<a href="https://github.com/kevindepro10-cool">
+<img src="https://img.shields.io/badge/GITHUB-KEVIN-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+</a>
+<a href="https://github.com/kevindepro10-cool?tab=repositories">
+<img src="https://img.shields.io/badge/PROJECTS-EXPLORE-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+</a>
+<a href="https://github.com/kevindepro10-cool?tab=followers">
+<img src="https://img.shields.io/github/followers/kevindepro10-cool?style=for-the-badge&color=00D9FF&label=FOLLOWERS"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=kevindepro10-cool&style=flat-square&color=00D9FF&label=PROFILE+VISITORS"/>
 
 </div>
 
 ---
 
-## `01 / About me`
+<div align="center">
 
-Hey, I'm **Kevin** — a developer who enjoys turning ideas into useful software.
+## `01 — WHO AM I?`
 
-I like exploring how things work, building projects from the ground up and improving them step by step. My interests range from web and application development to AI-powered tools, automation and game development.
+**Hey, I'm Kevin. Welcome to my development space.**
+
+I enjoy designing, developing and experimenting with software.
+My goal is to turn creative ideas into functional applications, powerful tools and interesting projects.
+
+</div>
 
 ```yaml
-name: Kevin
-handle: kevindepro10-cool
-role: Developer · Builder · Curious learner
-interests:
-  - Software and application development
-  - AI tools and automation
-  - Developer utilities
-  - Modern interfaces and user experience
-  - Game development
-principle: "Think. Build. Improve. Repeat."
+developer:
+  name: Kevin
+  username: kevindepro10-cool
+
+  focus:
+    - Software Development
+    - Artificial Intelligence
+    - Automation
+    - Developer Tools
+    - Application Development
+    - Game Development
+
+  mindset:
+    - Build something useful
+    - Experiment with new technologies
+    - Improve existing solutions
+    - Never stop learning
+
+  philosophy: "Think. Create. Build. Improve."
 ```
 
-## `02 / Tech stack`
+---
 
-### Languages
+## `02 — TECHNOLOGY STACK`
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JSON-292929?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
-</p>
-
-### Tools & environment
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-</p>
-
-## `03 / Featured project`
+### Programming languages
 
 <div align="center">
 
-### [gitglance](https://github.com/kevindepro10-cool/gitglance)
+<img src="https://skillicons.dev/icons?i=html,css,js,cs,python,java&theme=dark" />
 
-**Understand a Git repository at a glance.**
+<br/><br/>
 
-A lightweight command-line tool that turns Git history into clear terminal reports — without third-party runtime dependencies.
-
-[![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-00A98F?style=flat-square)](https://github.com/kevindepro10-cool/gitglance)
-[![Repository](https://img.shields.io/badge/Repository-View%20project-181717?style=flat-square&logo=github)](https://github.com/kevindepro10-cool/gitglance)
+<img src="https://img.shields.io/badge/JSON-111827?style=for-the-badge&logo=json&logoColor=white"/>
 
 </div>
 
-| Command | What it shows |
-|:--|:--|
-| `summary` | Repository overview, HEAD, authors and language breakdown |
-| `authors` | Contributor leaderboard and line statistics |
-| `activity` | Commit activity by week or weekday |
-| `hotspots` | Frequently changed files |
-| `stale` | Branches that have not been updated recently |
+### Development tools
 
-**Explore:** [Source code](https://github.com/kevindepro10-cool/gitglance) · [All repositories](https://github.com/kevindepro10-cool?tab=repositories)
+<div align="center">
 
-## `04 / What I like building`
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,visualstudio,windows&theme=dark" />
+
+</div>
+
+### Areas of interest
+
+<div align="center">
+
+| Field | Focus |
+|:---|:---|
+| ⚙️ Software Engineering | Applications and utilities |
+| 🤖 Artificial Intelligence | AI assistants and intelligent systems |
+| 🔄 Automation | Workflows and productivity |
+| 🌐 Web Development | Modern interfaces and web applications |
+| 🎮 Game Development | Game systems and interactive experiences |
+| 🖥️ System Development | Desktop tools and utilities |
+
+</div>
+
+---
+
+## `03 — FEATURED PROJECTS`
+
+<div align="center">
+
+### ⚡ Projects I'm building
+
+</div>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚙️ Developer tools</h3>
-      Small utilities that make everyday development easier, clearer and faster.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 AI & automation</h3>
-      Experiments with assistants, smarter workflows and useful automation.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Apps & interfaces</h3>
-      Functional applications with clean layouts and thoughtful user experiences.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎮 Game development</h3>
-      Prototypes, gameplay systems and interactive experiences.
-    </td>
-  </tr>
-</table>
+<tr>
+<td width="50%" valign="top">
 
-## `05 / GitHub activity`
+<h3>🚀 FusionOS</h3>
+
+A project focused on creating a modern software experience.
+
+**Focus:** Software · UI · Development
+
+<a href="https://github.com/kevindepro10-cool/FusionOS">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🔍 GitGlance</h3>
+
+A lightweight command-line tool for understanding Git repositories.
+
+**Focus:** Python · Git · CLI
+
+<a href="https://github.com/kevindepro10-cool/gitglance">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🤖 AI Experiments</h3>
+
+Exploring AI assistants, intelligent tools and automated workflows.
+
+**Focus:** Python · AI · Automation
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🛠️ Developer Tools</h3>
+
+Building utilities designed to simplify everyday development.
+
+**Focus:** JavaScript · Python · C#
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=kevindepro10-cool&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kevindepro10-cool&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=E6EDF3&langs_count=6" alt="Most used languages" />
-
-<br/>
-
-<img width="72%" src="https://streak-stats.demolab.com?user=kevindepro10-cool&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub contribution streak" />
+<a href="https://github.com/kevindepro10-cool?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+</a>
 
 </div>
 
-## `06 / Find me`
+---
+
+## `04 — GITHUB ANALYTICS`
 
 <div align="center">
 
-[![GitHub Profile](https://img.shields.io/badge/Visit%20my-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kevindepro10-cool)
-[![Repositories](https://img.shields.io/badge/Explore-my%20repositories-00D9FF?style=for-the-badge&logo=github&logoColor=111111)](https://github.com/kevindepro10-cool?tab=repositories)
+<a href="https://github.com/kevindepro10-cool">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kevindepro10-cool&show_icons=true&hide_border=true&bg_color=080D19&title_color=00D9FF&icon_color=00D9FF&text_color=E6EDF3&rank_icon=github&include_all_commits=true"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kevindepro10-cool&layout=compact&hide_border=true&bg_color=080D19&title_color=00D9FF&text_color=E6EDF3&langs_count=8"/>
+
+</a>
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=kevindepro10-cool&hide_border=true&background=080D19&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=kevindepro10-cool&bg_color=080D19&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"/>
+
+</div>
+
+---
+
+## `05 — CURRENT FOCUS`
+
+<div align="center">
+
+| Status | Focus |
+|:---:|:---|
+| ⚡ | Building new software projects |
+| 🤖 | Exploring AI-powered applications |
+| ⚙️ | Improving development workflows |
+| 💻 | Learning new programming techniques |
+| 🎮 | Experimenting with game development |
+
+</div>
+
+---
+
+## `06 — CONNECT`
+
+<div align="center">
+
+<a href="https://github.com/kevindepro10-cool">
+<img src="https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://github.com/kevindepro10-cool?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-Explore-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my GitHub profile!**
+
+*Ideas become projects. Projects become possibilities.*
 
 <br/>
 
-*Always curious. Always building. Always improving.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00D9FF,50:10213D,100:080B16&section=footer" width="100%" alt="Blue gradient footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:00D9FF,50:10213D,100:050816"/>
 
 </div>
