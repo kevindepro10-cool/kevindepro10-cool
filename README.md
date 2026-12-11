@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=260&color=0:050816,35:0B1830,70:123B61,100:00D9FF&text=KEVIN&fontSize=90&fontColor=FFFFFF&fontAlignY=43&desc=DEVELOPER%20%7C%20CREATOR%20%7C%20INNOVATOR&descSize=17&descAlignY=68&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050816,35:0B1830,70:123B61,100:00D9FF&text=KEVIN&fontSize=90&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20PROJECT%20BUILDER&descSize=18&descAlignY=60&animation=fadeIn&section=header" />
 
 <br/>
 
@@ -12,8 +12,17 @@
 <a href="https://github.com/kevindepro10-cool">
 <img src="https://img.shields.io/badge/GITHUB-KEVIN-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
+<a href="https://x.com/kevindepro10">
+<img src="https://img.shields.io/badge/FOLLOW%20ON-X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+<a href="https://www.youtube.com/@KevXCode-89583">
+<img src="https://img.shields.io/badge/SUBSCRIBE-YOUTUBE-FF0033?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+
+<br/><br/>
+
 <a href="https://github.com/kevindepro10-cool?tab=repositories">
-<img src="https://img.shields.io/badge/PROJECTS-EXPLORE-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/EXPLORE-PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 <a href="https://github.com/kevindepro10-cool?tab=followers">
 <img src="https://img.shields.io/github/followers/kevindepro10-cool?style=for-the-badge&color=00D9FF&label=FOLLOWERS"/>
@@ -31,10 +40,19 @@
 
 ## `01 — WHO AM I?`
 
-**Hey, I'm Kevin. Welcome to my development space.**
+### Hey, I'm Kevin!
+
+**Developer · Creator · Project Builder**
 
 I enjoy designing, developing and experimenting with software.
+
 My goal is to turn creative ideas into functional applications, powerful tools and interesting projects.
+
+I explore different technologies, build projects from the ground up and continuously improve my skills.
+
+<br/>
+
+*"Think. Create. Build. Improve."*
 
 </div>
 
@@ -51,13 +69,14 @@ developer:
     - Application Development
     - Game Development
 
-  mindset:
-    - Build something useful
-    - Experiment with new technologies
-    - Improve existing solutions
-    - Never stop learning
+  interests:
+    - Modern UI Design
+    - Desktop Applications
+    - Web Technologies
+    - AI Assistants
+    - System Development
 
-  philosophy: "Think. Create. Build. Improve."
+  philosophy: "Think. Build. Improve. Repeat."
 ```
 
 ---
@@ -84,11 +103,11 @@ developer:
 
 </div>
 
-### Areas of interest
+### My development interests
 
 <div align="center">
 
-| Field | Focus |
+| Category | Description |
 |:---|:---|
 | ⚙️ Software Engineering | Applications and utilities |
 | 🤖 Artificial Intelligence | AI assistants and intelligent systems |
@@ -105,7 +124,7 @@ developer:
 
 <div align="center">
 
-### ⚡ Projects I'm building
+### ⚡ Things I'm building
 
 </div>
 
@@ -117,7 +136,7 @@ developer:
 
 A project focused on creating a modern software experience.
 
-**Focus:** Software · UI · Development
+**Technologies:** Software · UI · Development
 
 <a href="https://github.com/kevindepro10-cool/FusionOS">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
@@ -130,7 +149,7 @@ A project focused on creating a modern software experience.
 
 A lightweight command-line tool for understanding Git repositories.
 
-**Focus:** Python · Git · CLI
+**Technologies:** Python · Git · CLI
 
 <a href="https://github.com/kevindepro10-cool/gitglance">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
@@ -138,6 +157,7 @@ A lightweight command-line tool for understanding Git repositories.
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -170,7 +190,46 @@ Building utilities designed to simplify everyday development.
 
 ---
 
-## `04 — GITHUB ANALYTICS`
+## `04 — WHAT I LOVE BUILDING`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Developer Tools
+
+Useful applications and utilities that make development easier.
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI & Automation
+
+Intelligent assistants, automated systems and AI experiments.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Applications
+
+Modern applications with clean interfaces and useful features.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎮 Game Development
+
+Interactive experiences, prototypes and gameplay systems.
+
+</td>
+</tr>
+</table>
+
+---
+
+## `05 — GITHUB ANALYTICS`
 
 <div align="center">
 
@@ -194,7 +253,7 @@ Building utilities designed to simplify everyday development.
 
 ---
 
-## `05 — CURRENT FOCUS`
+## `06 — CURRENT FOCUS`
 
 <div align="center">
 
@@ -210,26 +269,45 @@ Building utilities designed to simplify everyday development.
 
 ---
 
-## `06 — CONNECT`
+## `07 — CONNECT WITH ME`
 
 <div align="center">
 
+### Find me on the internet
+
+<br/>
+
 <a href="https://github.com/kevindepro10-cool">
-<img src="https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://github.com/kevindepro10-cool?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-Explore-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+<a href="https://x.com/kevindepro10">
+<img src="https://img.shields.io/badge/X%20(TWITTER)-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://www.youtube.com/@KevXCode-89583">
+<img src="https://img.shields.io/badge/YOUTUBE-FF0033?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**Thanks for visiting my GitHub profile!**
-
-*Ideas become projects. Projects become possibilities.*
+| Platform | Account |
+|:---|:---|
+| 🐙 GitHub | [@kevindepro10-cool](https://github.com/kevindepro10-cool) |
+| 𝕏 X | [@kevindepro10](https://x.com/kevindepro10) |
+| ▶️ YouTube | [KevXCode](https://www.youtube.com/@KevXCode-89583) |
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:00D9FF,50:10213D,100:050816"/>
+### Let's connect and build something awesome.
+
+**Thanks for visiting my GitHub profile!**
+
+<br/>
+
+*Always curious. Always building. Always improving.*
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:00D9FF,50:10213D,100:050816"/>
+
