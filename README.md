@@ -16,7 +16,7 @@
 
 ---
 
-## `01 / About m`
+## `01 / About me`
 
 Hey, I'm **Kevin** — a developer who enjoys turning ideas into useful software.
 
