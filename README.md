@@ -1,36 +1,35 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050816,35:0B1830,70:123B61,100:00D9FF&text=KEVIN&fontSize=90&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20PROJECT%20BUILDER&descSize=18&descAlignY=60&animation=fadeIn&section=header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050816,35:0B1830,70:123B61,100:00D9FF&text=KEVIN&fontSize=90&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE-ENTWICKLER%20%7C%20CREATOR%20%7C%20PROJEKTBAUER&descSize=18&descAlignY=60&animation=fadeIn&section=header" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=700&color=00D9FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub.;Building+software+that+matters.;Exploring+AI+%26+automation.;Turning+ideas+into+reality.;Always+learning.+Always+building." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=700&color=00D9FF&center=true&vCenter=true&width=750&lines=Willkommen+auf+meinem+GitHub-Profil.+;Ich+baue+Software,+die+Probleme+l%C3%B6st.+;KI+%26+Automation+%26+Web-Entwicklung.+;Ideen+werden+zu+echten+Projekten.+;Immer+neugierig.+Immer+am+Bauen." />
 
 <br/><br/>
 
 <a href="https://github.com/kevindepro10-cool">
-<img src="https://img.shields.io/badge/GITHUB-KEVIN-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/GITHUB-PROFIL-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 <a href="https://x.com/kevindepro10">
-<img src="https://img.shields.io/badge/FOLLOW%20ON-X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+<img src="https://img.shields.io/badge/FOLLOW-AUF-X-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 <a href="https://www.youtube.com/@KevXCode-89583">
-<img src="https://img.shields.io/badge/SUBSCRIBE-YOUTUBE-FF0033?style=for-the-badge&logo=youtube&logoColor=white"/>
+<img src="https://img.shields.io/badge/ABONNIEREN-YOUTUBE-FF0033?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/kevindepro10-cool?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/ALLE-PROJEKTE-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 <a href="https://github.com/kevindepro10-cool?tab=followers">
-<img src="https://img.shields.io/github/followers/kevindepro10-cool?style=for-the-badge&color=00D9FF&label=FOLLOWERS"/>
+<img src="https://img.shields.io/github/followers/kevindepro10-cool?style=for-the-badge&color=00D9FF&label=FOLLOWER"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=kevindepro10-cool&style=flat-square&color=00D9FF&label=PROFILE+VISITORS"/>
+<img src="https://komarev.com/ghpvc/?username=kevindepro10-cool&style=flat-square&color=00D9FF&label=PROFIL-BESUCHE"/>
 
 </div>
 
@@ -38,21 +37,19 @@
 
 <div align="center">
 
-## `01 — WHO AM I?`
+## `01 — ÜBER MICH`
 
-### Hey, I'm Kevin!
+### Hallo, ich bin Kevin! 👋
 
-**Developer · Creator · Project Builder**
+**Softwareentwickler · Creator · Projektbauer**
 
-I enjoy designing, developing and experimenting with software.
+Ich entwerfe, entwickle und experimentiere gern mit Software. Mein Ziel ist es, kreative Ideen in funktionierende Anwendungen, nützliche Tools und spannende Projekte zu verwandeln.
 
-My goal is to turn creative ideas into functional applications, powerful tools and interesting projects.
-
-I explore different technologies, build projects from the ground up and continuously improve my skills.
+Ich baue Projekte von Grund auf, probiere ständig neue Technologien aus und verbessere meine Skills jeden Tag ein Stück mehr.
 
 <br/>
 
-*"Think. Create. Build. Improve."*
+*"Denken. Bauen. Verbessern. Wiederholen."*
 
 </div>
 
@@ -60,176 +57,133 @@ I explore different technologies, build projects from the ground up and continuo
 developer:
   name: Kevin
   username: kevindepro10-cool
+  location: Deutschland 🇩🇪
 
   focus:
     - Software Development
-    - Artificial Intelligence
-    - Automation
+    - Artificial Intelligence & Automation
+    - Web Development
     - Developer Tools
-    - Application Development
     - Game Development
 
-  interests:
-    - Modern UI Design
-    - Desktop Applications
-    - Web Technologies
-    - AI Assistants
-    - System Development
+  stack:
+    - HTML · CSS · JavaScript
+    - Python
+    - Three.js · Vite
+    - SQLite
+    - Git · GitHub
 
-  philosophy: "Think. Build. Improve. Repeat."
+  philosophy: "Denken. Bauen. Verbessern. Wiederholen."
 ```
 
 ---
 
 ## `02 — TECHNOLOGY STACK`
 
-### Programming languages
+### Programmiersprachen
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,cs,python,java&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cs,java&theme=dark" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/JSON-111827?style=for-the-badge&logo=json&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLITE-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white"/>
 
 </div>
 
-### Development tools
+### Entwicklungstools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,visualstudio,windows&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,windows,vite&theme=dark" />
 
 </div>
 
-### My development interests
+### Schwerpunkte
 
 <div align="center">
 
-| Category | Description |
+| Kategorie | Was ich damit mache |
 |:---|:---|
-| ⚙️ Software Engineering | Applications and utilities |
-| 🤖 Artificial Intelligence | AI assistants and intelligent systems |
-| 🔄 Automation | Workflows and productivity |
-| 🌐 Web Development | Modern interfaces and web applications |
-| 🎮 Game Development | Game systems and interactive experiences |
-| 🖥️ System Development | Desktop tools and utilities |
+| ⚙️ Software Engineering | Anwendungen und Tools von Grund auf bauen |
+| 🤖 KI & Automation | KI-Assistenten, intelligente Systeme, Workflows |
+| 🌐 Webentwicklung | Moderne Oberflächen und Webanwendungen |
+| 🎮 Game Development | Interaktive Erlebnisse und 3D-Visualisierungen |
+| 🖥️ Systementwicklung | Desktop-Tools und Dienstprogramme |
 
 </div>
 
 ---
 
-## `03 — FEATURED PROJECTS`
+## `03 — MEINE PROJEKTE`
 
 <div align="center">
 
-### ⚡ Things I'm building
+### Das baue ich gerade
 
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<h3>🚀 FusionOS</h3>
+<h3>🛠️ SkillHub</h3>
 
-A project focused on creating a modern software experience.
+Der **One-Click-Marktplatz für Claude Code Skills**. Skills durchsuchen, filtern und mit einem Befehl installieren — inklusive Web-UI und Python-Installer.
 
-**Technologies:** Software · UI · Development
+**Tech:** Python · JavaScript · HTML · Claude Code
 
-<a href="https://github.com/kevindepro10-cool/FusionOS">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+<a href="https://github.com/kevindepro10-cool/skillhub">
+<img src="https://img.shields.io/badge/REPO-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+<a href="https://kevindepro10-cool.github.io/skillhub/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-00D9FF?style=for-the-badge&logo=githubpages&logoColor=black"/>
 </a>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<h3>🔍 GitGlance</h3>
+<h3>🎮 DualSense Studio</h3>
 
-A lightweight command-line tool for understanding Git repositories.
+Interaktive **3D-Web-App für den PS5 DualSense-Controller**: sechs Farbvarianten, animierte Tasten, freie Drehung, Zoom und verschiedene Kameraansichten.
 
-**Technologies:** Python · Git · CLI
+**Tech:** Three.js · Vite · JavaScript · HTML5 · CSS3
 
-<a href="https://github.com/kevindepro10-cool/gitglance">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+<a href="https://github.com/kevindepro10-cool/dualsense-studio">
+<img src="https://img.shields.io/badge/REPO-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 </td>
-</tr>
+<td width="33%" valign="top">
 
-<tr>
-<td width="50%" valign="top">
+<h3>🛒 Aurora Shop</h3>
 
-<h3>🤖 AI Experiments</h3>
+Dropshipping-Plattform mit **SQLite-Datenbank, REST-API, Lieferanten-Integration und Auftrags-Workflow**. Verkaufspreise werden aus Einkaufspreis und Aufschlag berechnet.
 
-Exploring AI assistants, intelligent tools and automated workflows.
+**Tech:** SQLite · JavaScript · HTML · CSS
 
-**Focus:** Python · AI · Automation
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🛠️ Developer Tools</h3>
-
-Building utilities designed to simplify everyday development.
-
-**Focus:** JavaScript · Python · C#
+Status: In Entwicklung
 
 </td>
 </tr>
 </table>
 
 <div align="center">
+
+<br/>
 
 <a href="https://github.com/kevindepro10-cool?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/ALLE_REPOSITORIES_ANSEHEN-111827?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 
 </div>
 
 ---
 
-## `04 — WHAT I LOVE BUILDING`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ Developer Tools
-
-Useful applications and utilities that make development easier.
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI & Automation
-
-Intelligent assistants, automated systems and AI experiments.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Applications
-
-Modern applications with clean interfaces and useful features.
-
-</td>
-<td width="50%" valign="top">
-
-### 🎮 Game Development
-
-Interactive experiences, prototypes and gameplay systems.
-
-</td>
-</tr>
-</table>
-
----
-
-## `05 — GITHUB ANALYTICS`
+## `04 — GITHUB-STATISTIKEN`
 
 <div align="center">
 
@@ -247,33 +201,33 @@ Interactive experiences, prototypes and gameplay systems.
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=kevindepro10-cool&bg_color=080D19&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=kevindepro10-cool&bg_color=080D19&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true&custom_title=MITBEITR%C3%84GE-AKTIVIT%C3%84T"/>
 
 </div>
 
 ---
 
-## `06 — CURRENT FOCUS`
+## `05 — AKTUELLER FOKUS`
 
 <div align="center">
 
-| Status | Focus |
+| Status | Fokus |
 |:---:|:---|
-| ⚡ | Building new software projects |
-| 🤖 | Exploring AI-powered applications |
-| ⚙️ | Improving development workflows |
-| 💻 | Learning new programming techniques |
-| 🎮 | Experimenting with game development |
+| ⚡ | Neue Softwareprojekte bauen |
+| 🤖 | KI-gestützte Anwendungen entdecken |
+| ⚙️ | Entwicklungs-Workflows verbessern |
+| 💻 | Neue Programmiertechniken lernen |
+| 🎮 | Mit Game Development experimentieren |
 
 </div>
 
 ---
 
-## `07 — CONNECT WITH ME`
+## `06 — VERBINDE DICH MIT MICH`
 
 <div align="center">
 
-### Find me on the internet
+### Finde mich im Internet
 
 <br/>
 
@@ -282,7 +236,7 @@ Interactive experiences, prototypes and gameplay systems.
 </a>
 
 <a href="https://x.com/kevindepro10">
-<img src="https://img.shields.io/badge/X%20(TWITTER)-000000?style=for-the-badge&logo=x&logoColor=white"/>
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 
 <a href="https://www.youtube.com/@KevXCode-89583">
@@ -291,7 +245,7 @@ Interactive experiences, prototypes and gameplay systems.
 
 <br/><br/>
 
-| Platform | Account |
+| Plattform | Account |
 |:---|:---|
 | 🐙 GitHub | [@kevindepro10-cool](https://github.com/kevindepro10-cool) |
 | 𝕏 X | [@kevindepro10](https://x.com/kevindepro10) |
@@ -299,15 +253,14 @@ Interactive experiences, prototypes and gameplay systems.
 
 <br/>
 
-### Let's connect and build something awesome.
+### Lass uns verbinden und etwas Großartiges bauen.
 
-**Thanks for visiting my GitHub profile!**
+**Danke für den Besuch auf meinem GitHub-Profil!**
 
 <br/>
 
-*Always curious. Always building. Always improving.*
+*Immer neugierig. Immer am Bauen. Immer am Verbessern.*
 
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:00D9FF,50:10213D,100:050816"/>
-
