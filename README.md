@@ -1,35 +1,35 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050816,35:0B1830,70:123B61,100:00D9FF&text=KEVIN&fontSize=90&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE-ENTWICKLER%20%7C%20CREATOR%20%7C%20PROJEKTBAUER&descSize=18&descAlignY=60&animation=fadeIn&section=header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050816,35:0B1830,70:123B61,100:00D9FF&text=KEVIN&fontSize=90&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CREATOR%20%7C%20PROJECT%20BUILDER&descSize=18&descAlignY=60&animation=fadeIn&section=header" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=700&color=00D9FF&center=true&vCenter=true&width=750&lines=Willkommen+auf+meinem+GitHub-Profil.+;Ich+baue+Software,+die+Probleme+l%C3%B6st.+;KI+%26+Automation+%26+Web-Entwicklung.+;Ideen+werden+zu+echten+Projekten.+;Immer+neugierig.+Immer+am+Bauen." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=700&color=00D9FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+profile.;I+build+software+that+solves+problems.;AI+%26+Automation+%26+Web+Development.;Ideas+become+real+projects.;Always+curious.+Always+building." />
 
 <br/><br/>
 
 <a href="https://github.com/kevindepro10-cool">
-<img src="https://img.shields.io/badge/GITHUB-PROFIL-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/GITHUB-PROFILE-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 <a href="https://x.com/kevindepro10">
-<img src="https://img.shields.io/badge/FOLLOW-AUF-X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+<img src="https://img.shields.io/badge/FOLLOW-ON-X-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 <a href="https://www.youtube.com/@KevXCode-89583">
-<img src="https://img.shields.io/badge/ABONNIEREN-YOUTUBE-FF0033?style=for-the-badge&logo=youtube&logoColor=white"/>
+<img src="https://img.shields.io/badge/SUBSCRIBE-YOUTUBE-FF0033?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/kevindepro10-cool?tab=repositories">
-<img src="https://img.shields.io/badge/ALLE-PROJEKTE-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/ALL-PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 <a href="https://github.com/kevindepro10-cool?tab=followers">
-<img src="https://img.shields.io/github/followers/kevindepro10-cool?style=for-the-badge&color=00D9FF&label=FOLLOWER"/>
+<img src="https://img.shields.io/github/followers/kevindepro10-cool?style=for-the-badge&color=00D9FF&label=FOLLOWERS"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=kevindepro10-cool&style=flat-square&color=00D9FF&label=PROFIL-BESUCHE"/>
+<img src="https://komarev.com/ghpvc/?username=kevindepro10-cool&style=flat-square&color=00D9FF&label=PROFILE+VISITS"/>
 
 </div>
 
@@ -37,19 +37,19 @@
 
 <div align="center">
 
-## `01 — ÜBER MICH`
+## `01 — ABOUT ME`
 
-### Hallo, ich bin Kevin! 👋
+### Hey, I'm Kevin! 👋
 
-**Softwareentwickler · Creator · Projektbauer**
+**Software Developer · Creator · Project Builder**
 
-Ich entwerfe, entwickle und experimentiere gern mit Software. Mein Ziel ist es, kreative Ideen in funktionierende Anwendungen, nützliche Tools und spannende Projekte zu verwandeln.
+I design, develop, and experiment with software. My goal is to turn creative ideas into functional applications, useful tools, and exciting projects.
 
-Ich baue Projekte von Grund auf, probiere ständig neue Technologien aus und verbessere meine Skills jeden Tag ein Stück mehr.
+I build projects from the ground up, constantly try out new technologies, and improve my skills every day.
 
 <br/>
 
-*"Denken. Bauen. Verbessern. Wiederholen."*
+*"Think. Build. Improve. Repeat."*
 
 </div>
 
@@ -57,7 +57,7 @@ Ich baue Projekte von Grund auf, probiere ständig neue Technologien aus und ver
 developer:
   name: Kevin
   username: kevindepro10-cool
-  location: Deutschland 🇩🇪
+  location: Germany 🇩🇪
 
   focus:
     - Software Development
@@ -73,14 +73,14 @@ developer:
     - SQLite
     - Git · GitHub
 
-  philosophy: "Denken. Bauen. Verbessern. Wiederholen."
+  philosophy: "Think. Build. Improve. Repeat."
 ```
 
 ---
 
 ## `02 — TECHNOLOGY STACK`
 
-### Programmiersprachen
+### Programming Languages
 
 <div align="center">
 
@@ -94,7 +94,7 @@ developer:
 
 </div>
 
-### Entwicklungstools
+### Development Tools
 
 <div align="center">
 
@@ -102,27 +102,27 @@ developer:
 
 </div>
 
-### Schwerpunkte
+### Focus Areas
 
 <div align="center">
 
-| Kategorie | Was ich damit mache |
+| Category | What I do with it |
 |:---|:---|
-| ⚙️ Software Engineering | Anwendungen und Tools von Grund auf bauen |
-| 🤖 KI & Automation | KI-Assistenten, intelligente Systeme, Workflows |
-| 🌐 Webentwicklung | Moderne Oberflächen und Webanwendungen |
-| 🎮 Game Development | Interaktive Erlebnisse und 3D-Visualisierungen |
-| 🖥️ Systementwicklung | Desktop-Tools und Dienstprogramme |
+| ⚙️ Software Engineering | Build applications and tools from scratch |
+| 🤖 AI & Automation | Intelligent assistants, AI systems, workflows |
+| 🌐 Web Development | Modern interfaces and web applications |
+| 🎮 Game Development | Interactive experiences and 3D visualizations |
+| 🖥️ System Development | Desktop tools and utilities |
 
 </div>
 
 ---
 
-## `03 — MEINE PROJEKTE`
+## `03 — MY PROJECTS`
 
 <div align="center">
 
-### Das baue ich gerade
+### What I'm building
 
 </div>
 
@@ -132,7 +132,7 @@ developer:
 
 <h3>🛠️ SkillHub</h3>
 
-Der **One-Click-Marktplatz für Claude Code Skills**. Skills durchsuchen, filtern und mit einem Befehl installieren — inklusive Web-UI und Python-Installer.
+The **one-click marketplace for Claude Code Skills**. Browse, filter, and install skills with a single command — including a web UI and Python installer.
 
 **Tech:** Python · JavaScript · HTML · Claude Code
 
@@ -148,7 +148,7 @@ Der **One-Click-Marktplatz für Claude Code Skills**. Skills durchsuchen, filter
 
 <h3>🎮 DualSense Studio</h3>
 
-Interaktive **3D-Web-App für den PS5 DualSense-Controller**: sechs Farbvarianten, animierte Tasten, freie Drehung, Zoom und verschiedene Kameraansichten.
+Interactive **3D web app for the PS5 DualSense controller**: six color variants, animated buttons, free rotation, zoom, and multiple camera angles.
 
 **Tech:** Three.js · Vite · JavaScript · HTML5 · CSS3
 
@@ -161,11 +161,11 @@ Interaktive **3D-Web-App für den PS5 DualSense-Controller**: sechs Farbvariante
 
 <h3>🛒 Aurora Shop</h3>
 
-Dropshipping-Plattform mit **SQLite-Datenbank, REST-API, Lieferanten-Integration und Auftrags-Workflow**. Verkaufspreise werden aus Einkaufspreis und Aufschlag berechnet.
+Dropshipping platform with **SQLite database, REST API, supplier integration, and order workflow**. Retail prices are calculated from cost price and markup.
 
 **Tech:** SQLite · JavaScript · HTML · CSS
 
-Status: In Entwicklung
+Status: In Development
 
 </td>
 </tr>
@@ -176,14 +176,14 @@ Status: In Entwicklung
 <br/>
 
 <a href="https://github.com/kevindepro10-cool?tab=repositories">
-<img src="https://img.shields.io/badge/ALLE_REPOSITORIES_ANSEHEN-111827?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-111827?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 
 </div>
 
 ---
 
-## `04 — GITHUB-STATISTIKEN`
+## `04 — GITHUB STATISTICS`
 
 <div align="center">
 
@@ -201,33 +201,33 @@ Status: In Entwicklung
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=kevindepro10-cool&bg_color=080D19&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true&custom_title=MITBEITR%C3%84GE-AKTIVIT%C3%84T"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=kevindepro10-cool&bg_color=080D19&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION+ACTIVITY"/>
 
 </div>
 
 ---
 
-## `05 — AKTUELLER FOKUS`
+## `05 — CURRENT FOCUS`
 
 <div align="center">
 
-| Status | Fokus |
+| Status | Focus |
 |:---:|:---|
-| ⚡ | Neue Softwareprojekte bauen |
-| 🤖 | KI-gestützte Anwendungen entdecken |
-| ⚙️ | Entwicklungs-Workflows verbessern |
-| 💻 | Neue Programmiertechniken lernen |
-| 🎮 | Mit Game Development experimentieren |
+| ⚡ | Building new software projects |
+| 🤖 | Exploring AI-powered applications |
+| ⚙️ | Improving development workflows |
+| 💻 | Learning new programming techniques |
+| 🎮 | Experimenting with game development |
 
 </div>
 
 ---
 
-## `06 — VERBINDE DICH MIT MICH`
+## `06 — CONNECT WITH ME`
 
 <div align="center">
 
-### Finde mich im Internet
+### Find me on the internet
 
 <br/>
 
@@ -245,7 +245,7 @@ Status: In Entwicklung
 
 <br/><br/>
 
-| Plattform | Account |
+| Platform | Account |
 |:---|:---|
 | 🐙 GitHub | [@kevindepro10-cool](https://github.com/kevindepro10-cool) |
 | 𝕏 X | [@kevindepro10](https://x.com/kevindepro10) |
@@ -253,13 +253,13 @@ Status: In Entwicklung
 
 <br/>
 
-### Lass uns verbinden und etwas Großartiges bauen.
+### Let's connect and build something awesome.
 
-**Danke für den Besuch auf meinem GitHub-Profil!**
+**Thanks for visiting my GitHub profile!**
 
 <br/>
 
-*Immer neugierig. Immer am Bauen. Immer am Verbessern.*
+*Always curious. Always building. Always improving.*
 
 </div>
 
